@@ -1,6 +1,18 @@
 # Mod Media
 
-Gameplay GIFs for mods by [Airam-7](https://github.com/Airam-7). Each mod has its own folder. Use the direct links below to embed an animation or open the file in a browser.
+Gameplay GIFs and screenshots for mods by [Airam-7](https://github.com/Airam-7). Each mod has its own folder. Use the direct links below to embed an image or open the file in a browser.
+
+## Parry with Shields
+
+[Nexus Mods](https://www.nexusmods.com/mountandblade2bannerlord/mods/12937) · [WebP files as served by Nexus](Parry-With-Shields/Nexus/)
+
+| Direct link | Dimensions | Duration |
+| --- | --- | --- |
+| [Demo-01.gif](https://raw.githubusercontent.com/Airam-7/Mod-Media/main/Parry-With-Shields/Demo-01.gif) | 692 × 388 | 4.3 s |
+| [Demo-02.gif](https://raw.githubusercontent.com/Airam-7/Mod-Media/main/Parry-With-Shields/Demo-02.gif) | 692 × 388 | 8 s |
+| [Demo-03.gif](https://raw.githubusercontent.com/Airam-7/Mod-Media/main/Parry-With-Shields/Demo-03.gif) | 692 × 388 | 7.8 s |
+| [Main-Menu.jpg](https://raw.githubusercontent.com/Airam-7/Mod-Media/main/Parry-With-Shields/Main-Menu.jpg) | 1920 × 1080 | Still |
+| [Settings.jpg](https://raw.githubusercontent.com/Airam-7/Mod-Media/main/Parry-With-Shields/Settings.jpg) | 1920 × 1080 | Still |
 
 ## Smithing Stamina Anywhere
 
