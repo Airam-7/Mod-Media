@@ -27,6 +27,7 @@ Mount & Blade II Bannerlord · v1.0.2
 
 | Media | Direct link | Dimensions | Duration |
 | --- | --- | --- | --- |
+| Nexus Mods cover | [Cover-Nexus.png](https://raw.githubusercontent.com/Airam-7/Mod-Media/main/Breaking-Walls/Cover-Nexus.png) | 3839 × 2159 | Still |
 | In-game settings | [Settings.png](https://raw.githubusercontent.com/Airam-7/Mod-Media/main/Breaking-Walls/Settings.png) | 3839 × 2159 | Still |
 | Original animation | [Cover.gif](https://raw.githubusercontent.com/Airam-7/Mod-Media/main/Breaking-Walls/Cover.gif) | 704 × 396 | 10.45 s |
 | Steam Workshop thumbnail | [Workshop.gif](https://raw.githubusercontent.com/Airam-7/Mod-Media/main/Breaking-Walls/Workshop.gif) | 192 × 192 | 10.42 s |
