@@ -23,6 +23,14 @@ Mount & Blade II Bannerlord · v1.0.2
 | Hold Alt on the campaign map | [ALT.gif](https://raw.githubusercontent.com/Airam-7/Mod-Media/main/Smithing-Stamina-Anywhere/ALT.gif) | 640 × 230 | 17.5 s | 30 |
 | Hover over the health icon | [Heart.gif](https://raw.githubusercontent.com/Airam-7/Mod-Media/main/Smithing-Stamina-Anywhere/Heart.gif) | 512 × 528 | 19 s | 30 |
 
+## Breaking Walls
+
+| Media | Direct link | Dimensions | Duration |
+| --- | --- | --- | --- |
+| In-game settings | [Settings.png](https://raw.githubusercontent.com/Airam-7/Mod-Media/main/Breaking-Walls/Settings.png) | 3839 × 2159 | Still |
+| Original animation | [Cover.gif](https://raw.githubusercontent.com/Airam-7/Mod-Media/main/Breaking-Walls/Cover.gif) | 704 × 396 | 10.45 s |
+| Steam Workshop thumbnail | [Workshop.gif](https://raw.githubusercontent.com/Airam-7/Mod-Media/main/Breaking-Walls/Workshop.gif) | 192 × 192 | 10.42 s |
+
 ## Adding media
 
 Use one folder per mod and short filenames without spaces. Keep existing paths unchanged so published links keep working. To update an animation across pages that use the main branch, replace the file at its existing path.
